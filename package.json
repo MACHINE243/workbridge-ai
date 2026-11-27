@@ -1,0 +1,9 @@
+{
+  "name": "workbridge-ai-track2",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx netlify-cli dev",
+    "build": "node -e \"console.log('WorkBridge AI static site ready for Netlify')\""
+  }
+}
